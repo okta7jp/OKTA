@@ -35,8 +35,10 @@
     .hero { background-color: #fafafa; padding: 20px; border-bottom: 1px solid #eee; margin-top: 12px; }
     .hero-inner { max-width: 800px; margin: 0 auto; }
     .hero-message { background: #fff; padding: 18px 20px; border-radius: 8px; border-left: 5px solid #d35400; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
-    .hero-kicker { font-size: 1rem; font-weight: bold; color: #d35400; margin: 0 0 4px 0; }
+    .hero-kicker { color: #d35400; }
     .hero-message h1 { font-size: 1.6rem; margin: 0; line-height: 1.4; }
+    .hero-mascot { float: right; width: 110px; height: auto; border-radius: 8px; margin: 8px 0 4px 14px; }
+    .hero-message::after { content: ''; display: block; clear: both; }
     .hero-lead { margin: 10px 0 0 0; font-size: 1rem; color: #555; }
 
     /* 季節のおすすめ */
@@ -137,6 +139,7 @@
       .service-img, .service-img-right, .price-img { flex: 0 0 80px; }
       .service-text h2 { font-size: 1.2rem; }
       .hero-message h1 { font-size: 1.3rem; }
+      .hero-mascot { width: 96px; }
       .ai-grid { grid-template-columns: repeat(2, 1fr); }
       .price-section { padding: 20px 15px; }
       .company-table th { width: 34%; white-space: normal; }
@@ -158,8 +161,8 @@
   <section class="hero">
     <div class="hero-inner">
       <div class="hero-message">
-        <p class="hero-kicker">京都で約50年</p>
-        <h1>家の修理・リフォームの<br>相談先です</h1>
+        <h1><span class="hero-kicker">京都で約50年</span><br>家の修理・リフォームの<br>相談先です</h1>
+        <img class="hero-mascot" src="https://drive.google.com/thumbnail?id=1XtLu1FOM1lcTxYOh38P21_RVJDBkUKp4&sz=w1000" alt="OKTAのマスコット ウサギ">
         <p class="hero-lead">蛇口の水漏れ、外れる網戸、重い引き戸から、内外装・水回りの改修まで。1級建築施工管理技士が直接うかがいます。</p>
       </div>
     </div>
