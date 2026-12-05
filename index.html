@@ -133,7 +133,8 @@
     .ai-team-lead { text-align: center; font-size: 0.95rem; color: #666; margin: 0 0 15px 0; }
     .ai-team-hero { text-align: center; margin-bottom: 20px; }
     .ai-team-hero img { width: 100%; max-width: 350px; height: auto; border-radius: 8px; }
-    .ai-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 30px; }
+    .ai-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 30px; align-items: start; }
+    .ai-col { display: contents; }
     .ai-card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 10px; text-align: center; }
     .ai-card img { width: 100%; height: auto; border-radius: 8px; border: 2px solid #eee; display: block; }
     .ai-card .ai-role { font-size: 0.8rem; color: #777; margin-top: 5px; font-weight: bold; line-height: 1.5; }
@@ -147,7 +148,8 @@
       .service-text h2 { font-size: 1.2rem; }
       .hero-message h1 { font-size: 1.3rem; }
       .hero-mascot { width: 88px; margin-left: 10px; }
-      .ai-grid { grid-template-columns: repeat(2, 1fr); }
+      .ai-grid { display: flex; gap: 12px; align-items: flex-start; }
+      .ai-col { display: flex; flex-direction: column; gap: 12px; flex: 1; min-width: 0; }
       .price-section { padding: 20px 15px; }
       .company-table th { width: 34%; white-space: normal; }
     }
@@ -322,25 +324,29 @@
       <img loading="lazy" src="https://drive.google.com/thumbnail?id=1PVqd59ZzaH_0cUikJ1d8gpbRZWA6ehz0&sz=w1000" alt="OKTA AIチーム">
     </div>
     <div class="ai-grid">
-      <div class="ai-card">
-        <img loading="lazy" src="https://drive.google.com/thumbnail?id=1Oe6yWIKIq_BXG1gdMDbS8hPrVcspPcZq&sz=w1000" alt="オクタ">
-        <div class="ai-role">現場実務支援AI<br>代表のAI双子<br>オクタ</div>
+      <div class="ai-col">
+        <div class="ai-card">
+          <img loading="lazy" src="https://drive.google.com/thumbnail?id=1Oe6yWIKIq_BXG1gdMDbS8hPrVcspPcZq&sz=w1000" alt="オクタ">
+          <div class="ai-role">現場実務支援AI<br>代表のAI双子<br>オクタ</div>
+        </div>
+        <div class="ai-card">
+          <img loading="lazy" src="https://drive.google.com/thumbnail?id=16vHznh5MpOqNP3fs3Ag3mlFQn7PVtaQF&sz=w1000" alt="パウルル">
+          <div class="ai-role">会計担当AI<br>某議長パウルル</div>
+        </div>
+        <div class="ai-card">
+          <img loading="lazy" src="https://drive.google.com/thumbnail?id=1ybjOQ1VybMTGnZ8I7dsX2INnmxTdZEzo&sz=w1000" alt="クロ">
+          <div class="ai-role">プログラム担当<br>クロ</div>
+        </div>
       </div>
-      <div class="ai-card">
-        <img loading="lazy" src="https://drive.google.com/thumbnail?id=1XtLu1FOM1lcTxYOh38P21_RVJDBkUKp4&sz=w1000" alt="ウサギ">
-        <div class="ai-role">現場実務支援AI<br>代表のペットが転生<br>ウサギ</div>
-      </div>
-      <div class="ai-card">
-        <img loading="lazy" src="https://drive.google.com/thumbnail?id=16vHznh5MpOqNP3fs3Ag3mlFQn7PVtaQF&sz=w1000" alt="パウルル">
-        <div class="ai-role">会計担当AI<br>某議長パウルル</div>
-      </div>
-      <div class="ai-card">
-        <img loading="lazy" src="https://drive.google.com/thumbnail?id=12Hjbx1tjV5toKClfStjoEj7as8sdQrXX&sz=w1000" alt="L">
-        <div class="ai-role">人間を取り締まる<br>鬼から生まれた 鬼<br>L [エル]</div>
-      </div>
-      <div class="ai-card">
-        <img loading="lazy" src="https://drive.google.com/thumbnail?id=1ybjOQ1VybMTGnZ8I7dsX2INnmxTdZEzo&sz=w1000" alt="クロ">
-        <div class="ai-role">プログラム担当<br>クロ</div>
+      <div class="ai-col">
+        <div class="ai-card">
+          <img loading="lazy" src="https://drive.google.com/thumbnail?id=1XtLu1FOM1lcTxYOh38P21_RVJDBkUKp4&sz=w1000" alt="ウサギ">
+          <div class="ai-role">現場実務支援AI<br>代表のペットが転生<br>ウサギ</div>
+        </div>
+        <div class="ai-card">
+          <img loading="lazy" src="https://drive.google.com/thumbnail?id=12Hjbx1tjV5toKClfStjoEj7as8sdQrXX&sz=w1000" alt="L">
+          <div class="ai-role">人間を取り締まる<br>鬼から生まれた 鬼<br>L [エル]</div>
+        </div>
       </div>
     </div>
 
