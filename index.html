@@ -23,7 +23,10 @@
   </script>
   <style>
     body { margin: 0; padding: 0; font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Yu Gothic', Meiryo, sans-serif; color: #333; background-color: #fcfcfc; line-height: 1.8; }
-    header { background-color: #fff; border-bottom: 2px solid #333; padding: 15px 20px; text-align: center; }
+    header { background-color: #fff; border-bottom: 2px solid #333; padding: 15px 20px; text-align: center; position: relative; }
+    .lang-row { text-align: right; margin: -8px -8px 4px 0; }
+    .lang-link { display: inline-block; font-size: 0.8rem; color: #2a7ab8; text-decoration: none; border: 1px solid #2a7ab8; border-radius: 12px; padding: 1px 9px; background: #fff; }
+    .en-page-btn { display: block; margin-top: 15px; background: #2a7ab8; color: #fff; text-align: center; text-decoration: none; font-weight: bold; padding: 12px; border-radius: 4px; letter-spacing: 1px; }
     .header-logo { font-size: 1.5rem; font-weight: bold; }
     .header-sub { font-size: 1rem; color: #666; margin-top: 3px; }
 
@@ -37,7 +40,7 @@
     .hero-message { background: #fff; padding: 18px 20px; border-radius: 8px; border-left: 5px solid #d35400; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
     .hero-kicker { color: #d35400; }
     .hero-message h1 { font-size: 1.6rem; margin: 0; line-height: 1.4; }
-    .hero-mascot { float: right; width: 110px; height: auto; border-radius: 8px; margin: 8px 0 4px 14px; }
+    .hero-mascot { float: right; width: 120px; height: auto; border-radius: 8px; margin: 0 0 4px 14px; }
     .hero-message::after { content: ''; display: block; clear: both; }
     .hero-lead { margin: 10px 0 0 0; font-size: 1rem; color: #555; }
 
@@ -143,7 +146,7 @@
       .service-img, .service-img-right, .price-img { flex: 0 0 80px; }
       .service-text h2 { font-size: 1.2rem; }
       .hero-message h1 { font-size: 1.3rem; }
-      .hero-mascot { width: 96px; }
+      .hero-mascot { width: 88px; margin-left: 10px; }
       .ai-grid { grid-template-columns: repeat(2, 1fr); }
       .price-section { padding: 20px 15px; }
       .company-table th { width: 34%; white-space: normal; }
@@ -153,6 +156,7 @@
 <body>
 
   <header>
+    <div class="lang-row"><a href="english.html" class="lang-link" lang="en">English / 中文</a></div>
     <div class="header-logo">OKTA オクノ工務店</div>
     <div class="header-sub">京都・宇治の家の修理とリフォーム<br>京都府中心（大阪・滋賀・兵庫もご相談ください）</div>
   </header>
@@ -160,24 +164,24 @@
   <section class="hero">
     <div class="hero-inner">
       <div class="hero-message">
-        <h1><span class="hero-kicker">京都で約50年</span><br>家の修理・リフォームの<br>相談先です</h1>
         <img class="hero-mascot" src="https://drive.google.com/thumbnail?id=1XtLu1FOM1lcTxYOh38P21_RVJDBkUKp4&sz=w1000" alt="OKTAのマスコット ウサギ">
+        <h1><span class="hero-kicker">京都で約50年</span><br>家の修理・<br>リフォームの<br>相談先です</h1>
         <p class="hero-lead">蛇口の水漏れ、外れる網戸、重い引き戸から、内外装・水回りの改修まで。</p>
       </div>
     </div>
   </section>
 
-  <!-- ▼ 季節の声かけ（季節ごとに差し替える。今は冬版） ▼ -->
+  <!-- ▼ 季節の声かけ（季節ごとに差し替える。<br>今は冬版） ▼ -->
   <section class="season">
     <h2>この冬、がまんしていませんか</h2>
     <div class="season-grid">
       <a class="season-card" href="https://forms.gle/gbFJ3wszTr25hp286" target="_blank" rel="noopener">
         <h3>🛁 寒いタイルのお風呂</h3>
-        <p>冬の寒い浴室は、体に大きな負担がかかります（ヒートショック）。今のお風呂のままできる対策から。</p>
+        <p>冬の寒い浴室は、体に大きな負担がかかります（ヒートショック）。<br>今のお風呂のままできる対策から。</p>
       </a>
       <a class="season-card" href="https://forms.gle/gbFJ3wszTr25hp286" target="_blank" rel="noopener">
         <h3>🚿 給湯器の交換</h3>
-        <p>真冬に壊れると、お湯が使えない日が続くことも。長く使っている給湯器は、寒くなる前に。</p>
+        <p>真冬に壊れると、お湯が使えない日が続くことも。<br>長く使っている給湯器は、寒くなる前に。</p>
       </a>
       <a class="season-card" href="https://forms.gle/gbFJ3wszTr25hp286" target="_blank" rel="noopener">
         <h3>🔥 暖房の後付け</h3>
@@ -189,11 +193,14 @@
       </a>
       <a class="season-card" href="https://forms.gle/gbFJ3wszTr25hp286" target="_blank" rel="noopener">
         <h3>🤝 補助金を使った改修</h3>
-        <p>介護改修（手すり、段差の解消など）。各種補助金が使えるか、お調べします。</p>
+        <p>介護改修（手すり、段差の解消など）。<br>各種補助金が使えるか、お調べします。</p>
       </a>
       <a class="season-card" href="https://forms.gle/gbFJ3wszTr25hp286" target="_blank" rel="noopener">
         <h3>📹 防犯カメラの設置</h3>
-        <p>ネットで買ったカメラの取り付けだけでも OK。電源・配線は電気工事士が対応します。</p>
+        <p>ネットで買ったカメラの取り付けだけでも OK。<br>電源・配線は電気工事士が対応します。</p>
+      </a>
+      <a class="season-card" href="https://forms.gle/gbFJ3wszTr25hp286" target="_blank" rel="noopener">
+        <h3>💡 蛍光灯からLED交換</h3>
       </a>
     </div>
     <p class="season-note">タップするとご相談フォームが開きます。</p>
@@ -208,12 +215,12 @@
         <p><span class="highlight">既存顧客とその紹介を中心に事業をしておりますが、お困りごとがあればご相談ください</span></p>
         <h3 class="en-title">ご縁のはじまり</h3>
         <ul class="en-list">
-          <li>たまたま同じ美容室に通っていたAさん。美容室の方の「あの人なら」で、ご依頼に。</li>
+          <li>たまたま同じ美容室に通っていたAさん。<br>美容室の方の「あの人なら」で、ご依頼に。</li>
           <li>近所で工事をしていたら、「うちも見てくれない？」と声をかけられて。</li>
-          <li>「リモコンが効かない」で伺ったら、ただの電池切れ…。そこからのお付き合い。</li>
+          <li>「リモコンが効かない」で伺ったら、ただの電池切れ…。<br>そこからのお付き合い。</li>
           <li>長くお付き合いのあるお客様から、ご友人をご紹介いただくことも多いです。</li>
         </ul>
-        <p>はじめての方も、話してみると、意外とどこかでつながっていたりします。まずはご相談ください。</p>
+        <p>はじめての方も、話してみると、意外とどこかでつながっていたりします。<br>まずはご相談ください。</p>
         <p style="font-size: 0.8rem; color: #777;">※ ご相談内容によっては、お断りする場合もあります。</p>
       </div>
     </div>
@@ -225,10 +232,10 @@
     <h2 class="section-title">代表プロフィール</h2>
     <div class="profile">
       <h3>タカシ</h3>
-      <p>いわゆる就職氷河期世代。独立後は、お客様第一で寄り添うことを大切にしています。時には3時のお茶の時間に世間話で話し込み、数時間経つことも…</p>
+      <p>いわゆる就職氷河期世代。<br>独立後は、お客様第一で寄り添うことを大切にしています。<br>時には3時のお茶の時間に世間話で話し込み、数時間経つことも…</p>
       <ul>
         <li>関西大学 法学部 卒</li>
-        <li>建築専門校 卒</li>
+        <li>京都建築専門学校 卒</li>
         <li>1級建築施工管理技士 ／ 2級建築士 ／ 石綿調査士・作業主任 ／ 木造耐震診断士 ／ 電気工事士 ／ ガス可とう管監理者ほか</li>
       </ul>
       <div class="profile-hobby">
@@ -236,7 +243,7 @@
         <p>🎹 音楽：Bill Evans ／ Robert Glasper ／ Vincent Ong ／ Keith Jarrett</p>
         <p>🎧 オーディブル、オーディオブックで本を聴いてます</p>
         <p>🎮 ゲームは GTA6 はじめました</p>
-        <p>☕ コーヒーにハマり中。今はケニアやインドネシアが好み</p>
+        <p>☕ コーヒーにハマり中。<br>今はケニアやインドネシアが好み</p>
         <p>🧠 AIとの融合、脳拡張を試み中</p>
       </div>
     </div>
@@ -246,13 +253,10 @@
     <div class="service-row row-global">
       <div class="service-text">
         <h2>non-JAPANESE OK</h2>
-        <p class="highlight">TATAMI 畳 / KAWARA 瓦 / SYOUJI 障子 / HUSUMA ふすま</p>
+        <p class="highlight">TATAMI 畳 / KAWARA 瓦 / SHOJI 障子 / FUSUMA ふすま</p>
+        <a href="english.html" class="en-page-btn" lang="en">English / 中文 page →</a>
         <div class="link-btns">
-          <a href="english.html" class="link-btn">English / 中文</a>
           <a href="https://translate.google.co.jp/" target="_blank" rel="noopener" class="link-btn">Translate</a>
-          <a href="https://chat.openai.com/" target="_blank" rel="noopener" class="link-btn">ChatGPT</a>
-          <a href="https://claude.ai/" target="_blank" rel="noopener" class="link-btn">Claude</a>
-          <a href="https://gemini.google.com/" target="_blank" rel="noopener" class="link-btn">Gemini</a>
         </div>
       </div>
     </div>
@@ -262,9 +266,9 @@
     <h2>家のお悩み「あるある」事典</h2>
     <p class="faq-lead">ひとつでも当てはまれば、ご相談ください。</p>
     <div class="faq-grid">
-      <div class="faq-item open"><div class="faq-title">1. 水回り（蛇口・風呂・トイレ）</div><div class="faq-content"><ul><li>水道の蛇口から、じんわり水漏れ。忘れた頃に「ポタッ」と音がする</li><li>昔ながらのタイル風呂が、冬場はとにかく冷たくて寒い</li><li>キッチンのシンク下の扉を開けると、なんだかいつもカビ臭い気がする</li><li>洗面所の水栓の根元に常に水が溜まっていて、拭いても拭いてもキリがない</li><li>お風呂の換気扇、回ってはいるけれど、音がうるさくなったしちゃんと吸っていない</li><li>キッチンの排水口の奥から、たまにボコボコと変な音がする日がある</li></ul></div></div>
-      <div class="faq-item"><div class="faq-title">2. 電気・設備（照明・コンセント等）</div><div class="faq-content"><ul><li>インターホンの画面が映らなくなったし、声も聞こえにくい</li><li>ネットで防犯カメラを買ったけれど、上手な付け方やコツが分からない</li><li>廊下のダウンライトの電球を替えたいけれど、カバーの外し方がわからない</li><li>掃除機をかける時、コンセントが足りなくて延長コードを引きずっている</li><li>Wi-Fiルーターの配線がぐちゃぐちゃでホコリの温床になっている</li><li>ブレーカーがよく落ちるけれど、どう整理していいかわからない</li><li>換気扇が回らない。同じ型がもう売っていない</li><li>照明が古くて、どれに替えればいいか分からない</li></ul></div></div>
-      <div class="faq-item"><div class="faq-title">3. 建具・内装（ドア・窓・網戸等）</div><div class="faq-content"><ul><li>トイレのドアノブがグラグラ。閉じ込められないか不安</li><li>引き戸が重くて「ゴロゴロ」と鈍い音がする</li><li>網戸がすぐ外れるし、少し破れているのをガムテープで凌いでいる</li><li>フローリングが歩くたびに「ギシッ」と鳴るのが気になる</li><li>窓の結露がひどくて、窓枠の木が黒く変色してきた</li><li>猫が引っ掻いてボロボロになった壁紙、一部分だけ直したい</li></ul></div></div>
+      <div class="faq-item open"><div class="faq-title">1. 水回り（蛇口・風呂・トイレ）</div><div class="faq-content"><ul><li>水道の蛇口から、じんわり水漏れ。<br>忘れた頃に「ポタッ」と音がする</li><li>昔ながらのタイル風呂が、冬場はとにかく冷たくて寒い</li><li>キッチンのシンク下の扉を開けると、なんだかいつもカビ臭い気がする</li><li>洗面所の水栓の根元に常に水が溜まっていて、拭いても拭いてもキリがない</li><li>お風呂の換気扇、回ってはいるけれど、音がうるさくなったしちゃんと吸っていない</li><li>キッチンの排水口の奥から、たまにボコボコと変な音がする日がある</li></ul></div></div>
+      <div class="faq-item"><div class="faq-title">2. 電気・設備（照明・コンセント等）</div><div class="faq-content"><ul><li>インターホンの画面が映らなくなったし、声も聞こえにくい</li><li>ネットで防犯カメラを買ったけれど、上手な付け方やコツが分からない</li><li>廊下のダウンライトの電球を替えたいけれど、カバーの外し方がわからない</li><li>掃除機をかける時、コンセントが足りなくて延長コードを引きずっている</li><li>Wi-Fiルーターの配線がぐちゃぐちゃでホコリの温床になっている</li><li>ブレーカーがよく落ちるけれど、どう整理していいかわからない</li><li>換気扇が回らない。<br>同じ型がもう売っていない</li><li>照明が古くて、どれに替えればいいか分からない</li></ul></div></div>
+      <div class="faq-item"><div class="faq-title">3. 建具・内装（ドア・窓・網戸等）</div><div class="faq-content"><ul><li>トイレのドアノブがグラグラ。<br>閉じ込められないか不安</li><li>引き戸が重くて「ゴロゴロ」と鈍い音がする</li><li>網戸がすぐ外れるし、少し破れているのをガムテープで凌いでいる</li><li>フローリングが歩くたびに「ギシッ」と鳴るのが気になる</li><li>窓の結露がひどくて、窓枠の木が黒く変色してきた</li><li>猫が引っ掻いてボロボロになった壁紙、一部分だけ直したい</li></ul></div></div>
       <div class="faq-item"><div class="faq-title">4. 外回り・その他（庭・家具・移動）</div><div class="faq-content"><ul><li>粗大ゴミに出したい家具が重くて2階から一人では下ろせない</li><li>庭の木が伸び放題だけど、植木屋に頼むほどではないしと放置している</li><li>雨どいから水がポタポタ落ちて、雨の日は音が気になって眠れない</li><li>ポストの蓋のバネが馬鹿になっていて、パカパカ鳴る</li><li>組み立て家具、途中までやったけれど部品が余って心が折れた</li><li>ベランダの物干し掛けが錆びていて洗濯物が汚れそう</li></ul></div></div>
     </div>
   </div>
@@ -290,15 +294,11 @@
         <h2>できること</h2>
         <p class="highlight">小～大規模修繕 ／ 内外装 ／ 水回り ／ 相談・調査 ／ DIYの技術サポート</p>
         <p style="font-size: 0.95rem; margin-top: 10px;">ネットで買った設備機器の取り付け方や、「組み立て家具の途中で心が折れた」時のリカバリーもお手伝いします。</p>
-        <p style="font-size: 0.95rem; margin-top: 10px;">家電・設備の調子が悪いときも。後継機・対応機を調べて手配し、電気工事士が取り付けまで。</p>
+        <p style="font-size: 0.95rem; margin-top: 10px;">家電・設備の調子が悪いときも。<br>後継機・対応機を調べて手配し、電気工事士が取り付けまで。</p>
       </div>
       <div class="service-img-right"><img loading="lazy" src="https://drive.google.com/thumbnail?id=16oUM-jrqETo-xV0_a7nOZ3sdKwlqye6O&sz=w1000" alt="調査"></div>
     </div>
 
-    <div class="news-section" style="margin: 0 0 30px 0; padding: 10px 0;">
-      <div class="news-item"><div class="news-text">💡 蛍光灯からLED交換承ります。</div></div>
-      <div class="news-item"><div class="news-text">🌐 For Non-Japanese Speakers (English/中文)<a href="english.html" class="news-link-btn">👉 TAP HERE</a></div></div>
-    </div>
 
     <h2 class="section-title">会社概要</h2>
     <table class="company-table">
@@ -306,7 +306,7 @@
       <tr><th>代表</th><td>タカシ</td></tr>
       <tr><th>所在地</th><td>京都府宇治市</td></tr>
       <tr><th>登録</th><td>建築士事務所（京都府登録）</td></tr>
-      <tr><th>対応エリア</th><td>京都府中心。大阪・滋賀・兵庫（西宮・甲東園）もご相談ください</td></tr>
+      <tr><th>対応エリア</th><td>京都府中心。<br>大阪・滋賀・兵庫（西宮・甲東園）もご相談ください</td></tr>
       <tr><th>お問い合わせ</th><td><a href="https://forms.gle/gbFJ3wszTr25hp286" target="_blank" rel="noopener">ご相談フォーム</a> ／ <a href="https://lin.ee/nBEpdhX" target="_blank" rel="noopener">LINE</a></td></tr>
     </table>
 
@@ -317,7 +317,7 @@
 
     <!-- ▼ AIチーム（裏方） ▼ -->
     <h2 class="section-title">現場をサポートする AI アシスタントチーム</h2>
-    <p class="ai-team-lead">うかがうのは人間です。段取り・書類・会計の裏方を AI チームが支えています。</p>
+    <p class="ai-team-lead">うかがうのは人間です。<br>段取り・書類・会計の裏方を AI チームが支えています。</p>
     <div class="ai-team-hero">
       <img loading="lazy" src="https://drive.google.com/thumbnail?id=1PVqd59ZzaH_0cUikJ1d8gpbRZWA6ehz0&sz=w1000" alt="OKTA AIチーム">
     </div>
@@ -353,7 +353,7 @@
       </div>
       <div class="price-important">
         <h4>【お見積り・著作権について】</h4>
-        <p>他社見積のダブルチェックのご相談はお受けいたしますが、適正である場合、実際の工事はそちらの業者様へご依頼ください。相見積もりは現地調査費用を頂戴します。見積書は「著作物」であり他社への提示は固くお断りします。</p>
+        <p>他社見積のダブルチェックのご相談はお受けいたしますが、適正である場合、実際の工事はそちらの業者様へご依頼ください。<br>相見積もりは現地調査費用を頂戴します。<br>見積書は「著作物」であり他社への提示は固くお断りします。</p>
       </div>
     </div>
   </div>
