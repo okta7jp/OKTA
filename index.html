@@ -22,10 +22,11 @@
   }
   </script>
   <style>
+    html { font-size: 18px; }
     body { margin: 0; padding: 0; font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Yu Gothic', Meiryo, sans-serif; color: #333; background-color: #fcfcfc; line-height: 1.8; }
     header { background-color: #fff; border-bottom: 2px solid #333; padding: 15px 20px; text-align: center; position: relative; }
     .lang-row { text-align: right; margin: -8px -8px 4px 0; }
-    .lang-link { display: inline-block; font-size: 0.8rem; color: #2a7ab8; text-decoration: none; border: 1px solid #2a7ab8; border-radius: 12px; padding: 1px 9px; background: #fff; }
+    .lang-link { display: inline-block; font-size: 0.85rem; color: #2a7ab8; text-decoration: none; border: 1px solid #2a7ab8; border-radius: 12px; padding: 1px 9px; background: #fff; }
     .en-page-btn { display: block; margin-top: 15px; background: #2a7ab8; color: #fff; text-align: center; text-decoration: none; font-weight: bold; padding: 12px; border-radius: 4px; letter-spacing: 1px; }
     .header-logo { font-size: 1.5rem; font-weight: bold; }
     .header-sub { font-size: 1rem; color: #666; margin-top: 3px; }
@@ -50,21 +51,21 @@
     .season-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .season-card { display: block; background: #fff; border: 1px solid #ddd; border-top: 4px solid #d35400; border-radius: 8px; padding: 12px 14px; text-decoration: none; color: #333; }
     .season-card h3 { font-size: 1.1rem; margin: 0 0 6px 0; line-height: 1.4; }
-    .season-card p { font-size: 0.9rem; margin: 0; color: #555; line-height: 1.6; }
-    .season-note { text-align: center; font-size: 0.85rem; color: #666; margin: 8px 0 0 0; }
+    .season-card p { font-size: 1rem; margin: 0; color: #444; line-height: 1.7; }
+    .season-note { text-align: center; font-size: 0.9rem; color: #666; margin: 8px 0 0 0; }
     .line-btn { background: #06c755; color: #fff; font-size: 1rem; letter-spacing: 2px; }
 
     /* 代表プロフィール */
     .profile { background: #fff; border: 1px solid #ddd; border-top: 4px solid #34495e; border-radius: 8px; padding: 20px; margin-bottom: 30px; }
     .profile h3 { margin: 0 0 8px 0; font-size: 1.3rem; }
-    .profile p { font-size: 0.95rem; margin: 0 0 10px 0; }
-    .profile ul { margin: 0; padding-left: 1.2em; font-size: 0.95rem; }
+    .profile p { font-size: 1rem; margin: 0 0 10px 0; }
+    .profile ul { margin: 0; padding-left: 1.2em; font-size: 1rem; }
     .profile-hobby { margin-top: 12px; border-top: 1px dashed #ccc; padding-top: 10px; }
     .profile-hobby h4 { margin: 0 0 6px 0; font-size: 1rem; color: #d35400; }
-    .profile-hobby p { font-size: 0.95rem; margin: 0 0 4px 0; }
+    .profile-hobby p { font-size: 1rem; margin: 0 0 4px 0; }
 
     .en-title { font-size: 1.05rem; margin: 14px 0 0 0; color: #34495e; }
-    .en-list { margin: 10px 0; padding-left: 1.2em; font-size: 0.95rem; }
+    .en-list { margin: 10px 0; padding-left: 1.2em; font-size: 1rem; }
     .en-list li { margin-bottom: 6px; }
 
     .news-section { padding: 10px 20px; background-color: #ffffff; max-width: 800px; margin: 20px auto 10px auto; box-sizing: border-box; }
@@ -77,15 +78,15 @@
 
     .faq-section { background-color: #ffffff; padding: 15px; max-width: 800px; margin: 0 auto 20px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
     .faq-section h2 { text-align: center; font-size: 1.3rem; border-bottom: 1px solid #333; padding-bottom: 5px; margin-bottom: 5px; }
-    .faq-lead { text-align: center; font-size: 0.9rem; color: #666; margin: 0 0 15px 0; }
+    .faq-lead { text-align: center; font-size: 0.95rem; color: #666; margin: 0 0 15px 0; }
     .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .faq-item { border: 1px solid #eee; border-radius: 4px; background: #fff; }
-    .faq-title { padding: 12px 10px; background-color: #fafafa; cursor: pointer; position: relative; font-weight: bold; font-size: 0.95rem; }
+    .faq-title { padding: 12px 10px; background-color: #fafafa; cursor: pointer; position: relative; font-weight: bold; font-size: 1rem; }
     .faq-title::after { content: '＋'; position: absolute; right: 10px; }
     .faq-item.open .faq-title::after { content: '－'; }
     .faq-content { max-height: 0; overflow: hidden; transition: max-height 0.25s; }
     .faq-item.open .faq-content { max-height: 1000px; }
-    .faq-content ul { padding: 10px 15px; list-style: none; margin: 0; font-size: 0.9rem; color: #555; }
+    .faq-content ul { padding: 10px 15px; list-style: none; margin: 0; font-size: 1rem; color: #444; }
     .faq-content li { border-bottom: 1px dashed #eee; padding: 6px 0; }
 
     .container { max-width: 800px; margin: 0 auto; padding: 0 20px 30px 20px; }
@@ -94,7 +95,7 @@
 
     .service-img { flex: 0 0 110px; text-align: center; margin-right: 20px; }
     .service-img img { width: 100%; height: auto; border-radius: 8px; border: 2px solid #eee; display: block; }
-    .service-img .ai-role { font-size: 0.8rem; color: #777; margin-top: 5px; font-weight: bold; }
+    .service-img .ai-role { font-size: 0.85rem; color: #777; margin-top: 5px; font-weight: bold; }
 
     .service-text { flex: 1; min-width: 0; }
     .service-text h2 { font-size: 1.6rem; margin: 0 0 10px 0; border-bottom: 2px solid #ccc; padding-bottom: 3px; color: #222; display: inline-block; }
@@ -102,7 +103,7 @@
     .highlight { font-weight: bold; color: #d35400; }
     .service-img-right { flex: 0 0 110px; margin-left: 20px; text-align: center; }
     .service-img-right img { width: 100%; height: auto; border-radius: 8px; border: 2px solid #eee; }
-    .service-img-right .ai-role { font-size: 0.8rem; color: #777; margin-top: 5px; font-weight: bold; }
+    .service-img-right .ai-role { font-size: 0.85rem; color: #777; margin-top: 5px; font-weight: bold; }
 
     .row-exterior { border-top-color: #2ecc71; }
     .row-investigation { border-top-color: #e67e22; }
@@ -110,9 +111,9 @@
     .row-global { border-top-color: #3498db; background-color: #f4f6f7;}
     .row-kuro { border-top-color: #4b0082; background-color: #f9f4ff; } /* クロさん専用色 */
 
-    .qualifications { font-size: 0.95rem; color: #555; background: #fff; padding: 12px; border: 1px dashed #ccc; margin-top: 10px; line-height: 1.6; }
+    .qualifications { font-size: 1rem; color: #555; background: #fff; padding: 12px; border: 1px dashed #ccc; margin-top: 10px; line-height: 1.6; }
     .link-btns { display: flex; gap: 10px; margin-top: 15px; flex-wrap: wrap; }
-    .link-btn { display: inline-block; padding: 10px 22px; background-color: #ecf0f1; color: #333; text-decoration: none; font-size: 0.9rem; border-radius: 25px; border: 1px solid #bdc3c7; }
+    .link-btn { display: inline-block; padding: 10px 22px; background-color: #ecf0f1; color: #333; text-decoration: none; font-size: 0.95rem; border-radius: 25px; border: 1px solid #bdc3c7; }
 
     .price-section { background: #fff; padding: 30px; margin-bottom: 30px; border-radius: 8px; border: 1px solid #ddd; }
     .price-section h2 { margin-top: 0; }
@@ -121,27 +122,29 @@
     .price-with-img { display: flex; gap: 20px; align-items: flex-start; }
     .price-img { flex: 0 0 110px; text-align: center; }
     .price-img img { width: 100%; height: auto; border-radius: 8px; border: 2px solid #eee; }
-    .price-important { background: #fdfbf7; padding: 20px; border-radius: 6px; border: 1px dashed #e67e22; margin-top: 15px; font-size: 0.9rem; }
+    .price-important { background: #fdfbf7; padding: 20px; border-radius: 6px; border: 1px dashed #e67e22; margin-top: 15px; font-size: 0.95rem; }
     .price-important h4 { margin-top: 0; }
 
     /* 会社概要 */
-    .company-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.95rem; margin-bottom: 30px; }
+    .company-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 1rem; margin-bottom: 30px; }
     .company-table th, .company-table td { border: 1px solid #ddd; padding: 10px 12px; text-align: left; vertical-align: top; }
     .company-table th { background: #fafafa; width: 30%; white-space: nowrap; }
 
     /* AIチーム（裏方） */
-    .ai-team-lead { text-align: center; font-size: 0.95rem; color: #666; margin: 0 0 15px 0; }
+    .ai-team-lead { text-align: center; font-size: 1rem; color: #666; margin: 0 0 15px 0; }
     .ai-team-hero { text-align: center; margin-bottom: 20px; }
     .ai-team-hero img { width: 100%; max-width: 350px; height: auto; border-radius: 8px; }
     .ai-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 30px; align-items: start; }
     .ai-col { display: contents; }
     .ai-card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 10px; text-align: center; }
     .ai-card img { width: 100%; height: auto; border-radius: 8px; border: 2px solid #eee; display: block; }
-    .ai-card .ai-role { font-size: 0.8rem; color: #777; margin-top: 5px; font-weight: bold; line-height: 1.5; }
+    .ai-card .ai-role { font-size: 0.85rem; color: #777; margin-top: 5px; font-weight: bold; line-height: 1.5; }
 
     footer { text-align: center; padding: 20px; color: #777; }
 
     @media (max-width: 650px) {
+      html { font-size: 17px; }
+      .header-sub { font-size: 0.9rem; }
       .faq-grid { grid-template-columns: 1fr; }
       .season-grid { grid-template-columns: 1fr; }
       .service-img, .service-img-right, .price-img { flex: 0 0 80px; }
@@ -160,7 +163,7 @@
   <header>
     <div class="lang-row"><a href="english.html" class="lang-link" lang="en">English / 中文</a></div>
     <div class="header-logo">OKTA オクノ工務店</div>
-    <div class="header-sub">京都・宇治の家の修理とリフォーム<br>京都府中心（大阪・滋賀・兵庫もご相談ください）</div>
+    <div class="header-sub">京都・宇治の家の修理とリフォーム<br>京都府中心<br>（大阪・滋賀・兵庫もご相談ください）</div>
   </header>
 
   <section class="hero">
@@ -223,7 +226,7 @@
           <li>長くお付き合いのあるお客様から、ご友人をご紹介いただくことも多いです。</li>
         </ul>
         <p>はじめての方も、話してみると、意外とどこかでつながっていたりします。<br>まずはご相談ください。</p>
-        <p style="font-size: 0.8rem; color: #777;">※ ご相談内容によっては、お断りする場合もあります。</p>
+        <p style="font-size: 0.85rem; color: #666;">※ ご相談内容によっては、お断りする場合もあります。</p>
       </div>
     </div>
     <div class="top-contact" style="margin-bottom: 30px; padding: 0;">
@@ -233,7 +236,7 @@
 
     <h2 class="section-title">代表プロフィール</h2>
     <div class="profile">
-      <h3>　</h3>
+      <h3>タカシ</h3>
       <p>いわゆる就職氷河期世代。<br>独立後は、お客様第一で寄り添うことを大切にしています。<br>時には3時のお茶の時間に世間話で話し込み、数時間経つことも…</p>
       <ul>
         <li>関西大学 法学部 卒</li>
@@ -294,8 +297,8 @@
       <div class="service-text">
         <h2>できること</h2>
         <p class="highlight">小～大規模修繕 ／ 内外装 ／ 水回り ／ 相談・調査 ／ DIYの技術サポート</p>
-        <p style="font-size: 0.95rem; margin-top: 10px;">ネットで買った設備機器の取り付け方や、「組み立て家具の途中で心が折れた」時のリカバリーもお手伝いします。</p>
-        <p style="font-size: 0.95rem; margin-top: 10px;">家電・設備の調子が悪いときも。<br>後継機・対応機を調べて手配し、電気工事士が取り付けまで。</p>
+        <p style="font-size: 1rem; margin-top: 10px;">ネットで買った設備機器の取り付け方や、「組み立て家具の途中で心が折れた」時のリカバリーもお手伝いします。</p>
+        <p style="font-size: 1rem; margin-top: 10px;">家電・設備の調子が悪いときも。<br>後継機・対応機を調べて手配し、電気工事士が取り付けまで。</p>
       </div>
       <div class="service-img-right"><img loading="lazy" src="https://drive.google.com/thumbnail?id=16oUM-jrqETo-xV0_a7nOZ3sdKwlqye6O&sz=w1000" alt="調査"></div>
     </div>
